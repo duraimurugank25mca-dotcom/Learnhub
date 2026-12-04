@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-[#f8f9fc] text-slate-900 font-sans;
+  }
+}
+
+@layer utilities {
+  .brand-gradient {
+    @apply bg-gradient-to-r from-[#5046e5] via-[#623cea] to-[#7c3aed];
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+}
